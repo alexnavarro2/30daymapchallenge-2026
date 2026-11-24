@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+.venv/
+*.har
+/day-*/data/source/*
+!/day-*/data/source/natural-earth-admin1.zip
+!/day-*/data/source/validacion.json
+/day-*/data/processed/*
+!/day-*/data/processed/audit.json
+/day-*/maps/

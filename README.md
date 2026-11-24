@@ -1,0 +1,9 @@
+# 30DayMapChallenge 2026
+
+Nos incorporamos tarde a la edición de 2026 y empezamos por el Día 01. Seguiremos los 30 temas en el orden del [calendario oficial](https://30daymapchallenge.com/).
+
+We joined the 2026 challenge late and are starting with Day 01. We'll follow all 30 official themes in order.
+
+| Día / Day | Tema / Theme | Mapa / Map |
+| --- | --- | --- |
+| 01 | Puntos / Points | [El mapa invisible del agua en Sonora](day-01-points-sonora/) |

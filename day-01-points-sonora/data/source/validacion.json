@@ -1,0 +1,313 @@
+{
+  "capa": "/ArcGIS/rest/services/REPDA_21/A_Subterráneos_enero_2021/MapServer/0",
+  "corte_nominal": "2021-01",
+  "alcance": "Respuestas de consultas espaciales en el HAR. Cobertura total sin verificar.",
+  "licencia": "Sin licencia explícita verificada",
+  "crs_har": 3857,
+  "crs_exportacion": 4326,
+  "maxRecordCount": null,
+  "lotes": [
+    {
+      "inicio": "2026-11-20T22:47:06.430Z",
+      "filas": 0,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-17537369.64288887,\"ymin\":2536537.44348865,\"xmax\":-15037230.942988832,\"ymax\":5036676.143388689,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:06.431Z",
+      "filas": 2500,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-15037230.942988832,\"ymin\":2536537.44348865,\"xmax\":-12537092.243088797,\"ymax\":5036676.143388689,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:06.433Z",
+      "filas": 2500,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-12537092.243088797,\"ymin\":2536537.44348865,\"xmax\":-10036953.54318876,\"ymax\":5036676.143388689,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:06.434Z",
+      "filas": 22,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-10036953.54318876,\"ymin\":2536537.44348865,\"xmax\":-7536814.843288723,\"ymax\":5036676.143388689,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:06.439Z",
+      "filas": 5,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-15037230.942988832,\"ymin\":36398.74358861521,\"xmax\":-12537092.243088797,\"ymax\":2536537.44348865,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:06.440Z",
+      "filas": 2500,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-12537092.243088797,\"ymin\":36398.74358861521,\"xmax\":-10036953.54318876,\"ymax\":2536537.44348865,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:06.441Z",
+      "filas": 2500,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-10036953.54318876,\"ymin\":36398.74358861521,\"xmax\":-7536814.843288723,\"ymax\":2536537.44348865,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:12.563Z",
+      "filas": 1,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-12537092.243088797,\"ymin\":5036676.143388689,\"xmax\":-10036953.54318876,\"ymax\":7536814.843288723,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:18.207Z",
+      "filas": 5,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-12224574.905599594,\"ymin\":3786606.7934351377,\"xmax\":-11912057.568112021,\"ymax\":4099124.1309227105,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:18.207Z",
+      "filas": 1,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-11912057.568112021,\"ymin\":3786606.7934351377,\"xmax\":-11599540.230624449,\"ymax\":4099124.1309227105,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:18.208Z",
+      "filas": 1,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-11599540.230624449,\"ymin\":3786606.7934351377,\"xmax\":-11287022.893136876,\"ymax\":4099124.1309227105,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:18.209Z",
+      "filas": 3,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-11287022.893136876,\"ymin\":3786606.7934351377,\"xmax\":-10974505.555649303,\"ymax\":4099124.1309227105,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:18.209Z",
+      "filas": 1,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-10974505.555649303,\"ymin\":3786606.7934351377,\"xmax\":-10661988.218161732,\"ymax\":4099124.1309227105,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:18.210Z",
+      "filas": 2500,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-12224574.905599594,\"ymin\":3474089.455947565,\"xmax\":-11912057.568112021,\"ymax\":3786606.7934351377,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:18.211Z",
+      "filas": 2108,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-11912057.568112021,\"ymin\":3474089.455947565,\"xmax\":-11599540.230624449,\"ymax\":3786606.7934351377,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:18.211Z",
+      "filas": 10,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-11599540.230624449,\"ymin\":3474089.455947565,\"xmax\":-11287022.893136876,\"ymax\":3786606.7934351377,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:18.212Z",
+      "filas": 6,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-11287022.893136876,\"ymin\":3474089.455947565,\"xmax\":-10974505.555649303,\"ymax\":3786606.7934351377,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:18.213Z",
+      "filas": 5,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-10974505.555649303,\"ymin\":3474089.455947565,\"xmax\":-10661988.218161732,\"ymax\":3786606.7934351377,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:18.956Z",
+      "filas": 2500,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-12537092.243087165,\"ymin\":3474089.455947565,\"xmax\":-12224574.905599594,\"ymax\":3786606.7934351377,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:18.958Z",
+      "filas": 2500,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-12537092.243087165,\"ymin\":3161572.118459992,\"xmax\":-12224574.905599594,\"ymax\":3474089.455947565,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:18.958Z",
+      "filas": 2500,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-12224574.905599594,\"ymin\":3161572.118459992,\"xmax\":-11912057.568112021,\"ymax\":3474089.455947565,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:18.959Z",
+      "filas": 2500,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-11912057.568112021,\"ymin\":3161572.118459992,\"xmax\":-11599540.230624449,\"ymax\":3474089.455947565,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:18.960Z",
+      "filas": 1663,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-11599540.230624449,\"ymin\":3161572.118459992,\"xmax\":-11287022.893136876,\"ymax\":3474089.455947565,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:18.961Z",
+      "filas": 2500,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-11287022.893136876,\"ymin\":3161572.118459992,\"xmax\":-10974505.555649303,\"ymax\":3474089.455947565,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:19.704Z",
+      "filas": 930,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-12849609.58057474,\"ymin\":3474089.455947565,\"xmax\":-12537092.243087165,\"ymax\":3786606.7934351377,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    },
+    {
+      "inicio": "2026-11-20T22:47:19.705Z",
+      "filas": 475,
+      "campos_solicitados": [
+        "*"
+      ],
+      "filtro_espacial": [
+        "{\"xmin\":-12849609.58057474,\"ymin\":3161572.118459992,\"xmax\":-12537092.243087165,\"ymax\":3474089.455947565,\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857}}"
+      ],
+      "limite_indicado": null
+    }
+  ],
+  "filas_en_cuerpos_distintos": 30236,
+  "fid_unicos": 29026,
+  "sonora": 6198,
+  "fechas": {
+    "FECHA_REGI": {
+      "min_utc": "1994-01-03T00:00:00.000+00:00",
+      "max_utc": "2021-01-27T00:00:00.000+00:00",
+      "nulos": 10
+    },
+    "FECHAVENCE": {
+      "min_utc": "1996-06-21T00:00:00.000+00:00",
+      "max_utc": "2214-10-05T00:00:00.000+00:00",
+      "nulos": 5602
+    }
+  },
+  "fid_del_ejemplo": []
+}

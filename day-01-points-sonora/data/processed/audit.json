@@ -1,0 +1,39 @@
+{
+  "source_sha256": "3fe9c21c6661ce1a0cd6fbf5379864ec58ce5584ad50779c66bc7e39d9547f49",
+  "source_crs": "EPSG:4326",
+  "captured_records": 29026,
+  "sonora_records": 6198,
+  "distinct_sonora_coordinates": 6108,
+  "sonora_municipality_codes": 68,
+  "sonora_bounds_wgs84": [
+    -115.00822222219998,
+    26.9119474167,
+    -108.60416666669998,
+    32.47777777779999
+  ],
+  "covered_by_natural_earth_sonora": 6157,
+  "outside_natural_earth_sonora": 41,
+  "raw_use_counts": {
+    "AGRICOLA": 1146,
+    "PECUARIO": 1139,
+    "INDUSTRIAL": 156,
+    "PUBLICO URBANO": 3447,
+    "SERVICIOS": 43,
+    "DOMESTICO": 256,
+    "ACUACULTURA": 4,
+    "DOMÉSTICO": 2,
+    "MULTIPLE": 1,
+    "MULTIPLES": 4
+  },
+  "mapped_use_counts": {
+    "AGRICOLA": 1146,
+    "PECUARIO": 1139,
+    "OTROS": 466,
+    "PUBLICO URBANO": 3447
+  },
+  "har_row_sum_in_distinct_bodies": 30236,
+  "har_bodies_of_2500_rows": 10,
+  "nominal_snapshot": "2021-01",
+  "capture_first_request_utc": "2026-11-20T22:47:06.430Z",
+  "capture_last_request_utc": "2026-11-20T22:47:19.705Z"
+}
