@@ -1,0 +1,19 @@
+TIPO_VIAL,administracion,recubrimiento,tramos,km
+Camino,Estatal,Grava,10,11.128917
+Camino,Estatal,Tierra,8,5.219053
+Camino,Municipal,Bloques,2,0.406353
+Camino,Municipal,Grava,2,2.803574
+Camino,Municipal,Tierra,5833,4790.525951
+Camino,Otro administrador,Bloques,2,0.356839
+Camino,Otro administrador,Grava,6,0.951196
+Camino,Otro administrador,Tierra,2238,1107.770559
+Camino,Sin dato / N/A,Bloques,69,40.102673
+Camino,Sin dato / N/A,Grava,74,38.681511
+Camino,Sin dato / N/A,Tierra,41578,37823.842718
+Carretera,Estatal,Asfalto,5715,5211.774858
+Carretera,Estatal,Concreto,57,18.828050
+Carretera,Federal,Asfalto,2498,2620.327030
+Carretera,Federal,Concreto,468,392.188166
+Carretera,Municipal,Asfalto,79,51.040962
+Carretera,Otro administrador,Concreto,8,3.079377
+Carretera,Sin dato / N/A,Asfalto,50,29.878313

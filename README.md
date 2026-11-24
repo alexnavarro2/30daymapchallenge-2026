@@ -7,3 +7,4 @@ We joined the 2026 challenge late and are starting with Day 01. We'll follow all
 | Día / Day | Tema / Theme | Mapa / Map |
 | --- | --- | --- |
 | 01 | Puntos / Points | [El mapa invisible del agua en Sonora](day-01-points-sonora/) |
+| 02 | Líneas / Lines | [Sonora más allá del asfalto](day-02-lines-sonora/) |
