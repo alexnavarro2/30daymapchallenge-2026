@@ -1,0 +1,8 @@
+/microdatos/
+!/maps/
+!/data/source/eic2025_vivienda.xlsx
+!/data/source/eic2025_micro_fd.xlsx
+!/data/source/marco-2025-entidades.zip
+!/data/processed/brecha-estatal.csv
+!/data/processed/brecha-estatal.gpkg
+!/data/processed/brecha-estatal.geojson

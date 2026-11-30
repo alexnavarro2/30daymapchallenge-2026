@@ -1,0 +1,297 @@
+{
+  "comprobaciones_tabulados": 39,
+  "entidades": 32,
+  "entidades_con_brecha": 32,
+  "casos_control": [
+    {
+      "hoja": "41",
+      "grupo": "Estados Unidos Mexicanos",
+      "viviendas": 39636594,
+      "pct_internet_inegi": 75.736394,
+      "pct_internet_calculado": 75.73639399994863
+    },
+    {
+      "hoja": "41",
+      "grupo": "1-2 499 habitantes",
+      "viviendas": 8006602,
+      "pct_internet_inegi": 52.222304,
+      "pct_internet_calculado": 52.22230354400031
+    },
+    {
+      "hoja": "41",
+      "grupo": "2 500-14 999 habitantes",
+      "viviendas": 5716278,
+      "pct_internet_inegi": 67.413971,
+      "pct_internet_calculado": 67.41397111896937
+    },
+    {
+      "hoja": "41",
+      "grupo": "15 000-49 999 habitantes",
+      "viviendas": 4148022,
+      "pct_internet_inegi": 77.574227,
+      "pct_internet_calculado": 77.5742269447944
+    },
+    {
+      "hoja": "41",
+      "grupo": "50 000-99 999 habitantes",
+      "viviendas": 1917108,
+      "pct_internet_inegi": 81.309817,
+      "pct_internet_calculado": 81.30981666134615
+    },
+    {
+      "hoja": "41",
+      "grupo": "100 000 y más habitantes",
+      "viviendas": 19848584,
+      "pct_internet_inegi": 86.696018,
+      "pct_internet_calculado": 86.69601821469985
+    },
+    {
+      "hoja": "42",
+      "grupo": "Estados Unidos Mexicanos",
+      "viviendas": 39636594,
+      "pct_internet_inegi": 75.736394,
+      "pct_internet_calculado": 75.73639399994863
+    },
+    {
+      "hoja": "42",
+      "grupo": "01 Aguascalientes",
+      "viviendas": 448471,
+      "pct_internet_inegi": 86.78822,
+      "pct_internet_calculado": 86.78822042004946
+    },
+    {
+      "hoja": "42",
+      "grupo": "02 Baja California",
+      "viviendas": 1300171,
+      "pct_internet_inegi": 87.083545,
+      "pct_internet_calculado": 87.08354516444375
+    },
+    {
+      "hoja": "42",
+      "grupo": "03 Baja California Sur",
+      "viviendas": 308129,
+      "pct_internet_inegi": 80.791487,
+      "pct_internet_calculado": 80.79148668252583
+    },
+    {
+      "hoja": "42",
+      "grupo": "04 Campeche",
+      "viviendas": 290856,
+      "pct_internet_inegi": 74.887573,
+      "pct_internet_calculado": 74.88757323211486
+    },
+    {
+      "hoja": "42",
+      "grupo": "05 Coahuila de Zaragoza",
+      "viviendas": 1029277,
+      "pct_internet_inegi": 82.642282,
+      "pct_internet_calculado": 82.64228191244922
+    },
+    {
+      "hoja": "42",
+      "grupo": "06 Colima",
+      "viviendas": 253142,
+      "pct_internet_inegi": 81.03278,
+      "pct_internet_calculado": 81.03278002069985
+    },
+    {
+      "hoja": "42",
+      "grupo": "07 Chiapas",
+      "viviendas": 1527261,
+      "pct_internet_inegi": 50.199868,
+      "pct_internet_calculado": 50.19986760612626
+    },
+    {
+      "hoja": "42",
+      "grupo": "08 Chihuahua",
+      "viviendas": 1256532,
+      "pct_internet_inegi": 78.405643,
+      "pct_internet_calculado": 78.40564346948585
+    },
+    {
+      "hoja": "42",
+      "grupo": "09 Ciudad de México",
+      "viviendas": 3017698,
+      "pct_internet_inegi": 88.777737,
+      "pct_internet_calculado": 88.77773720233105
+    },
+    {
+      "hoja": "42",
+      "grupo": "10 Durango",
+      "viviendas": 564266,
+      "pct_internet_inegi": 71.97616,
+      "pct_internet_calculado": 71.97616017977337
+    },
+    {
+      "hoja": "42",
+      "grupo": "11 Guanajuato",
+      "viviendas": 1806039,
+      "pct_internet_inegi": 75.243779,
+      "pct_internet_calculado": 75.24377934252804
+    },
+    {
+      "hoja": "42",
+      "grupo": "12 Guerrero",
+      "viviendas": 994289,
+      "pct_internet_inegi": 57.142943,
+      "pct_internet_calculado": 57.142943349468815
+    },
+    {
+      "hoja": "42",
+      "grupo": "13 Hidalgo",
+      "viviendas": 1000332,
+      "pct_internet_inegi": 70.494996,
+      "pct_internet_calculado": 70.4949956614404
+    },
+    {
+      "hoja": "42",
+      "grupo": "14 Jalisco",
+      "viviendas": 2618660,
+      "pct_internet_inegi": 82.1532,
+      "pct_internet_calculado": 82.15320049185462
+    },
+    {
+      "hoja": "42",
+      "grupo": "15 México",
+      "viviendas": 5225729,
+      "pct_internet_inegi": 78.217317,
+      "pct_internet_calculado": 78.21731666529206
+    },
+    {
+      "hoja": "42",
+      "grupo": "16 Michoacán de Ocampo",
+      "viviendas": 1440471,
+      "pct_internet_inegi": 70.49708,
+      "pct_internet_calculado": 70.49708046881888
+    },
+    {
+      "hoja": "42",
+      "grupo": "17 Morelos",
+      "viviendas": 621174,
+      "pct_internet_inegi": 74.32378,
+      "pct_internet_calculado": 74.32378045442984
+    },
+    {
+      "hoja": "42",
+      "grupo": "18 Nayarit",
+      "viviendas": 407046,
+      "pct_internet_inegi": 74.866231,
+      "pct_internet_calculado": 74.86623133503339
+    },
+    {
+      "hoja": "42",
+      "grupo": "19 Nuevo León",
+      "viviendas": 1934559,
+      "pct_internet_inegi": 86.383718,
+      "pct_internet_calculado": 86.38371845986605
+    },
+    {
+      "hoja": "42",
+      "grupo": "20 Oaxaca",
+      "viviendas": 1240957,
+      "pct_internet_inegi": 57.898461,
+      "pct_internet_calculado": 57.8984606235349
+    },
+    {
+      "hoja": "42",
+      "grupo": "21 Puebla",
+      "viviendas": 1946475,
+      "pct_internet_inegi": 68.626569,
+      "pct_internet_calculado": 68.62656854056692
+    },
+    {
+      "hoja": "42",
+      "grupo": "22 Querétaro",
+      "viviendas": 798592,
+      "pct_internet_inegi": 84.018247,
+      "pct_internet_calculado": 84.01824711492226
+    },
+    {
+      "hoja": "42",
+      "grupo": "23 Quintana Roo",
+      "viviendas": 704362,
+      "pct_internet_inegi": 84.680321,
+      "pct_internet_calculado": 84.68032063058484
+    },
+    {
+      "hoja": "42",
+      "grupo": "24 San Luis Potosí",
+      "viviendas": 851117,
+      "pct_internet_inegi": 69.260983,
+      "pct_internet_calculado": 69.26098292009206
+    },
+    {
+      "hoja": "42",
+      "grupo": "25 Sinaloa",
+      "viviendas": 948744,
+      "pct_internet_inegi": 77.79928,
+      "pct_internet_calculado": 77.7992798900441
+    },
+    {
+      "hoja": "42",
+      "grupo": "26 Sonora",
+      "viviendas": 978855,
+      "pct_internet_inegi": 79.185273,
+      "pct_internet_calculado": 79.18527258889212
+    },
+    {
+      "hoja": "42",
+      "grupo": "27 Tabasco",
+      "viviendas": 771562,
+      "pct_internet_inegi": 69.776246,
+      "pct_internet_calculado": 69.77624610854345
+    },
+    {
+      "hoja": "42",
+      "grupo": "28 Tamaulipas",
+      "viviendas": 1155193,
+      "pct_internet_inegi": 76.843869,
+      "pct_internet_calculado": 76.8438693794024
+    },
+    {
+      "hoja": "42",
+      "grupo": "29 Tlaxcala",
+      "viviendas": 388597,
+      "pct_internet_inegi": 69.946243,
+      "pct_internet_calculado": 69.94624250830552
+    },
+    {
+      "hoja": "42",
+      "grupo": "30 Veracruz de Ignacio de la Llave",
+      "viviendas": 2534245,
+      "pct_internet_inegi": 67.068377,
+      "pct_internet_calculado": 67.06837736682917
+    },
+    {
+      "hoja": "42",
+      "grupo": "31 Yucatán",
+      "viviendas": 774387,
+      "pct_internet_inegi": 79.286713,
+      "pct_internet_calculado": 79.28671323253103
+    },
+    {
+      "hoja": "42",
+      "grupo": "32 Zacatecas",
+      "viviendas": 499406,
+      "pct_internet_inegi": 75.744985,
+      "pct_internet_calculado": 75.74498504223017
+    }
+  ],
+  "nacional": {
+    "viviendas_rural": 8006602,
+    "con_internet_rural": 4181232,
+    "sin_respuesta_rural": 14811,
+    "muestra_rural": 3251634,
+    "pct_rural": 52.22230354400031,
+    "viviendas_urbano": 31629992,
+    "con_internet_urbano": 25838095,
+    "sin_respuesta_urbano": 5474,
+    "muestra_urbano": 4076215,
+    "pct_urbano": 81.68859163796184,
+    "brecha_pp": 29.466288093961523,
+    "error_estandar_aprox_pp": 0.1429306967132373,
+    "ic90_inf_pp": 29.231167097868248,
+    "ic90_sup_pp": 29.7014090900548,
+    "estratos_muestrales_una_upm": 0
+  }
+}
