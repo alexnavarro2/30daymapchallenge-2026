@@ -1,0 +1,4 @@
+!/maps/
+!/data/source/*.osm
+!/data/processed/cuatro-mexicos.gpkg
+/personalizado/
