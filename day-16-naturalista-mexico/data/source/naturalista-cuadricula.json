@@ -1,0 +1,21 @@
+{
+  "crs": "EPSG:3857",
+  "extent": [
+    -13775786.985667605,
+    -8766409.899970295,
+    626172.1357121654,
+    4383204.9499851465
+  ],
+  "zoom": 6,
+  "tiles": 48,
+  "endpoint": "https://api.inaturalist.org/v1/grid/{z}/{x}/{y}.png",
+  "filters": {
+    "quality_grade": "research",
+    "photos": "true",
+    "geo": "true",
+    "d2": "2026-12-07",
+    "created_d2": "2026-12-07",
+    "place_id": 6793,
+    "color": "#107e64"
+  }
+}

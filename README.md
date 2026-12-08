@@ -13,3 +13,4 @@ We joined the 2026 challenge late and are starting with Day 01. We'll follow all
 | 11 | Sentidos: sonido / Senses: Sound | [México en 30 segundos de sismos](day-11-sismos-mexico/) |
 
 | 15 | Al revés / Inside out | [México bajo cero](day-15-mexico-bajo-cero/) |
+| 16 | Mapa colaborativo / Collaborative map | [México en foco](day-16-naturalista-mexico/) |
