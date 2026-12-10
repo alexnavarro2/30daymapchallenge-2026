@@ -1,0 +1,6 @@
+{
+  "core-2026-jun-ago-u.nc": "https://psl.noaa.gov/cgi-bin/data/atmoswrit/map.proc.pl?dataset1=CORe&var=10m+Zonal+Wind&iy=2026&fmonth=5&fmonth2=7&type=0&xlat1=12&xlat2=34&xlon1=240&xlon2=276",
+  "core-2026-jun-ago-v.nc": "https://psl.noaa.gov/cgi-bin/data/atmoswrit/map.proc.pl?dataset1=CORe&var=10m+Meridional+Wind&iy=2026&fmonth=5&fmonth2=7&type=0&xlat1=12&xlat2=34&xlon1=240&xlon2=276",
+  "core-2026-sep-nov-u.nc": "https://psl.noaa.gov/cgi-bin/data/atmoswrit/map.proc.pl?dataset1=CORe&var=10m+Zonal+Wind&iy=2026&fmonth=8&fmonth2=10&type=0&xlat1=12&xlat2=34&xlon1=240&xlon2=276",
+  "core-2026-sep-nov-v.nc": "https://psl.noaa.gov/cgi-bin/data/atmoswrit/map.proc.pl?dataset1=CORe&var=10m+Meridional+Wind&iy=2026&fmonth=8&fmonth2=10&type=0&xlat1=12&xlat2=34&xlon1=240&xlon2=276"
+}
