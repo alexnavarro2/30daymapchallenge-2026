@@ -1,0 +1,233 @@
+[
+  {
+    "entidad": "01",
+    "registros": 72057,
+    "localizados": 72057,
+    "sha256": "20ec111e5ecf9c6013f639a52f68372ca9af6415e4c2b68fee6ef343c37eb87c",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_01_csv.zip"
+  },
+  {
+    "entidad": "02",
+    "registros": 139561,
+    "localizados": 139561,
+    "sha256": "edd718aa2868026e193640ab03b086ef154d2e4bcac789ad39c87c27a67548ec",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_02_csv.zip"
+  },
+  {
+    "entidad": "03",
+    "registros": 42646,
+    "localizados": 42646,
+    "sha256": "4e28694502c91ed5ddfd66f58a47e22670b5e6fce803d41d22a9682901d1dc34",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_03_csv.zip"
+  },
+  {
+    "entidad": "04",
+    "registros": 47852,
+    "localizados": 47852,
+    "sha256": "81b41bbb1d355b86f047360e3c3c712ff582ca3b7df14c879e769696393daba7",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_04_csv.zip"
+  },
+  {
+    "entidad": "05",
+    "registros": 127238,
+    "localizados": 127238,
+    "sha256": "6bd0ba1314726b0c084095031269f1a1153537bee4dfbb1c4b24e49691d5b9e6",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_05_csv.zip"
+  },
+  {
+    "entidad": "06",
+    "registros": 42223,
+    "localizados": 42223,
+    "sha256": "f353b2575cd08d8d020b9cd02c61f04953ec9b8e381d19a531a3523b1f655189",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_06_csv.zip"
+  },
+  {
+    "entidad": "07",
+    "registros": 251022,
+    "localizados": 251022,
+    "sha256": "6baa3e7ea1b377e912ce5aaca4dfc6d800f2559eddfe66b90f6d4c4de83eda1f",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_07_csv.zip"
+  },
+  {
+    "entidad": "08",
+    "registros": 142528,
+    "localizados": 142528,
+    "sha256": "d1b133317b8c34c5816540165b5fb7886e476a3333e0a8e2204cabab76a99504",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_08_csv.zip"
+  },
+  {
+    "entidad": "09",
+    "registros": 463740,
+    "localizados": 463740,
+    "sha256": "91a83d544606f75ae7e2922ca103d8cc5dba20cf8238ec128fd86da8d1fbe07d",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_09_csv.zip"
+  },
+  {
+    "entidad": "10",
+    "registros": 75154,
+    "localizados": 75154,
+    "sha256": "f77603a755e98d4bb127663726a06e6531945399257479e51e44655b4ffd1358",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_10_csv.zip"
+  },
+  {
+    "entidad": "11",
+    "registros": 297110,
+    "localizados": 297110,
+    "sha256": "0b80608592da3e165f80efb2243b581cbb3ab2dfe6dcd2a319d9abb25b97de76",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_11_csv.zip"
+  },
+  {
+    "entidad": "12",
+    "registros": 185902,
+    "localizados": 185902,
+    "sha256": "10a5fd07a6e995549235cd8339dcafc408b34838864b919507a6af6cb86cf102",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_12_csv.zip"
+  },
+  {
+    "entidad": "13",
+    "registros": 160819,
+    "localizados": 160819,
+    "sha256": "357fd1f8e924ab83cc4fde8f412d3de49b1b6d75422a82b0a35b58673279a4af",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_13_csv.zip"
+  },
+  {
+    "entidad": "14",
+    "registros": 403409,
+    "localizados": 403409,
+    "sha256": "77ea719510c2c6c6359e291fb77427050df7ef8a84718832931056df91a60858",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_14_csv.zip"
+  },
+  {
+    "entidad": "15",
+    "registros": 520000,
+    "localizados": 520000,
+    "sha256": "68a11e972d19dfd8bb86daf71af32dbb3fdd5a02cfd40227dc91bcac634c112f",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_15_1_csv.zip"
+  },
+  {
+    "entidad": "15",
+    "registros": 301567,
+    "localizados": 301567,
+    "sha256": "e0f89f8377988e8d1243e037c064ac6ce2398d7648755a9435670a2c204ba2db",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_15_2_csv.zip"
+  },
+  {
+    "entidad": "16",
+    "registros": 287755,
+    "localizados": 287755,
+    "sha256": "9bac8137e17caaca8bf419d8d8c2850b91b8092b935f18922c486ad14235b1fd",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_16_csv.zip"
+  },
+  {
+    "entidad": "17",
+    "registros": 113201,
+    "localizados": 113201,
+    "sha256": "80c505d8477b882be9f5aca0167803209aa9ab4176a56a5d7073e0cd7a8dace4",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_17_csv.zip"
+  },
+  {
+    "entidad": "18",
+    "registros": 73494,
+    "localizados": 73494,
+    "sha256": "7bd7e29cd28aa9e2cddb18926b03b21dde594ff244f60e8af7bef4d0f79a7c08",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_18_csv.zip"
+  },
+  {
+    "entidad": "19",
+    "registros": 211718,
+    "localizados": 211718,
+    "sha256": "c74f5cae5baa22ee8223c3a07dc5a761ba3e96f2c38e545b3e38c5e824f57d07",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip"
+  },
+  {
+    "entidad": "20",
+    "registros": 280840,
+    "localizados": 280840,
+    "sha256": "8bc945b01ea4f7b8fec90959ce2046cf5248c312b984835f7ac6486899f1093a",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_20_csv.zip"
+  },
+  {
+    "entidad": "21",
+    "registros": 411395,
+    "localizados": 411395,
+    "sha256": "94103add79efed028f2e0bf08f02f9a9d27749a3ab25b468faf3fd455729196b",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_21_csv.zip"
+  },
+  {
+    "entidad": "22",
+    "registros": 109140,
+    "localizados": 109140,
+    "sha256": "b65fa751f70c098a21ea1a52976f1682db683f60f969bf9a9080767eb99eaa15",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_22_csv.zip"
+  },
+  {
+    "entidad": "23",
+    "registros": 69300,
+    "localizados": 69300,
+    "sha256": "f50f1fb8e36e6ebbd71fc211c42b59b0f6c5358e0c4b70054f9c88ab5362c4dc",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_23_csv.zip"
+  },
+  {
+    "entidad": "24",
+    "registros": 127942,
+    "localizados": 127942,
+    "sha256": "ee8ff9376c06dea8020fd904e8c9aa0c5d2f12edbb5572a87d95c884930ab1dc",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_24_csv.zip"
+  },
+  {
+    "entidad": "25",
+    "registros": 138911,
+    "localizados": 138911,
+    "sha256": "6fe19bfd5c4972fe68bfbf5a309f71e9c4ad772122cde7d5133ef31a92d32c50",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_25_csv.zip"
+  },
+  {
+    "entidad": "26",
+    "registros": 128521,
+    "localizados": 128521,
+    "sha256": "c1d7601e1e8a9b6e5ce62d9389deb19b3df8e8a1ce180949149785a23d78e6a5",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_26_csv.zip"
+  },
+  {
+    "entidad": "27",
+    "registros": 95477,
+    "localizados": 95477,
+    "sha256": "3955e2597af0729ed549450020d79f72b1fcec261243679656ea9cb09388bbcf",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_27_csv.zip"
+  },
+  {
+    "entidad": "28",
+    "registros": 149182,
+    "localizados": 149182,
+    "sha256": "8f7f6371c55fe22f27779d058f1d04e1b458c20f2e4470d8f7a2b80a4e584d02",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_28_csv.zip"
+  },
+  {
+    "entidad": "29",
+    "registros": 99527,
+    "localizados": 99527,
+    "sha256": "f5405efea4cc79813ea84df9c66a91c3b508053e1ecfa2b5647f6b3f559cd1da",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_29_csv.zip"
+  },
+  {
+    "entidad": "30",
+    "registros": 357305,
+    "localizados": 357305,
+    "sha256": "be6b59d2917c66c343eb0e28bbbdc49247061816f2c7b81dcdd8959fa35d9a6b",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_30_csv.zip"
+  },
+  {
+    "entidad": "31",
+    "registros": 146448,
+    "localizados": 146448,
+    "sha256": "577e03d7f854af2f3b0d71a7182f918c8b8c1abb712172f0c7ac5e299ec39a88",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_31_csv.zip"
+  },
+  {
+    "entidad": "32",
+    "registros": 75263,
+    "localizados": 75263,
+    "sha256": "e71832a99e859809d3f5907e6904cc294e0e2afe9f220eb71aef29cd686fe216",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_32_csv.zip"
+  }
+]
