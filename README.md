@@ -15,3 +15,4 @@ We joined the 2026 challenge late and are starting with Day 01. We'll follow all
 | 15 | Al revés / Inside out | [México bajo cero](day-15-mexico-bajo-cero/) |
 | 16 | Mapa colaborativo / Collaborative map | [México en foco](day-16-naturalista-mexico/) |
 | 17 | Luz y oscuridad / Light & dark | [¿Dónde termina el resplandor?](day-17-luz-nocturna-anp/) |
+| 18 | NULL | [¿No llovió o faltó el dato?](day-18-lluvia-sin-dato/) |
