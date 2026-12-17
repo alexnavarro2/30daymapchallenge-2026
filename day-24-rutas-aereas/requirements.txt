@@ -1,0 +1,7 @@
+geopandas>=1.0
+matplotlib>=3.8
+pandas>=2.1
+numpy>=1.26
+openpyxl>=3.1
+pyogrio>=0.9
+pyproj>=3.6
