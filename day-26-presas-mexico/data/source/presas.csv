@@ -1,0 +1,37 @@
+grupo,entidad,presa,llenado_pct,corte,fuente,capacidad_hm3,metodo_capacidad,fuente_capacidad,corte_capacidad
+Sonora y Chihuahua,26,La Angostura,73.3,2026-12-17,agrodata,703.4,NAMO publicado,agrodata,2026-12-17
+Sonora y Chihuahua,26,El Novillo,37.4,2026-12-17,agrodata,2833.6,NAMO publicado,agrodata,2026-12-17
+Sonora y Chihuahua,26,Oviáchic,34.8,2026-12-17,agrodata,3023.1,NAMO publicado,agrodata,2026-12-17
+Sonora y Chihuahua,26,Mocúzari,46.7,2026-12-17,agrodata,1200,NAMO publicado,agrodata,2026-12-17
+Sonora y Chihuahua,26,Los Pilares,7.0,2026-12-17,agrodata,392.6,NAMO publicado,agrodata,2026-12-17
+Sonora y Chihuahua,26,El Molinito,8.4,2026-12-17,agrodata,121.2,NAMO publicado,agrodata,2026-12-17
+Sonora y Chihuahua,26,Hermosillo,0.4,2026-12-17,agrodata,219.5,NAMO publicado,agrodata,2026-12-17
+Sonora y Chihuahua,08,Guadalupe,78.3,2026-12-17,agrodata,79.4,NAMO publicado,agrodata,2026-12-17
+Sonora y Chihuahua,26,Santa Teresa,26.6,2026-12-17,agrodata,41.5,NAMO publicado,agrodata,2026-12-17
+Sonora y Chihuahua,26,Punta de Agua,80.1,2026-12-17,agrodata,16.2,NAMO publicado,agrodata,2026-12-17
+Sinaloa,25,Huites,33.5,2026-12-17,lineadirecta,3203.0,volumen / fracción de llenado,lineadirecta,2026-12-17
+Sinaloa,25,Miguel Hidalgo,44.8,2026-12-17,lineadirecta,3309.8,volumen / fracción de llenado,lineadirecta,2026-12-17
+Sinaloa,25,Josefa Ortiz,98.5,2026-12-17,lineadirecta,519.0,volumen / fracción de llenado,lineadirecta,2026-12-17
+Sinaloa,25,Bacurato,51.0,2026-12-17,lineadirecta,1617.6,volumen / fracción de llenado,lineadirecta,2026-12-17
+Sinaloa,25,El Sabinal,48.2,2026-12-17,lineadirecta,294.0,volumen / fracción de llenado,lineadirecta,2026-12-17
+Sinaloa,25,Eustaquio Buelna,70.1,2026-12-17,lineadirecta,80.2,volumen / fracción de llenado,lineadirecta,2026-12-17
+Sinaloa,25,Adolfo López Mateos,37.9,2026-12-17,lineadirecta,3090.5,volumen / fracción de llenado,lineadirecta,2026-12-17
+Sinaloa,25,Sanalona,60.6,2026-12-17,lineadirecta,688.0,volumen / fracción de llenado,lineadirecta,2026-12-17
+Sinaloa,25,Juan Guerrero,33.1,2026-12-17,lineadirecta,55.0,volumen / fracción de llenado,lineadirecta,2026-12-17
+Sinaloa,25,El Comedero,47.5,2026-12-17,lineadirecta,2581.1,volumen / fracción de llenado,lineadirecta,2026-12-17
+Sinaloa,25,El Salto,94.1,2026-12-17,lineadirecta,403.8,volumen / fracción de llenado,lineadirecta,2026-12-17
+Sinaloa,25,Santa María,93.4,2026-12-17,lineadirecta,810.5,volumen / fracción de llenado,lineadirecta,2026-12-17
+Sinaloa,25,Picachos,98.5,2026-12-17,lineadirecta,322.1,volumen / fracción de llenado,lineadirecta,2026-12-17
+Durango,10,El Palmito,43.0,2026-12-15,contactohoy,2956.9,volumen / fracción de llenado,contactohoy_capacidad,2026-12-01
+Durango,10,Francisco Zarco,42.1,2026-12-15,contactohoy,309.2,volumen / fracción de llenado,contactohoy_capacidad,2026-12-01
+Durango,10,Santiago Bayacora,100.2,2026-12-15,contactohoy,130.0,volumen / fracción de llenado,contactohoy_capacidad,2026-12-01
+Durango,10,Guadalupe Victoria,99.5,2026-12-15,contactohoy,84.8,volumen / fracción de llenado,contactohoy_capacidad,2026-12-01
+Durango,10,Peña del Águila,99.0,2026-12-15,contactohoy,28.0,volumen / fracción de llenado,contactohoy_capacidad,2026-12-01
+Durango,10,Caboraca,98.9,2026-12-15,contactohoy,45.0,volumen / fracción de llenado,contactohoy_capacidad,2026-12-01
+Durango,10,Francisco Villa,86.9,2026-12-15,contactohoy,73.3,volumen / fracción de llenado,contactohoy_capacidad,2026-12-01
+Durango,10,Villa Hidalgo,33.7,2026-12-15,contactohoy,23.1,volumen / fracción de llenado,contactohoy_capacidad,2026-12-01
+Durango,10,San Gabriel,43.6,2026-12-15,contactohoy,245.3,volumen / fracción de llenado,contactohoy_capacidad,2026-12-01
+Durango,10,Santa Elena,98.0,2026-12-15,contactohoy,15.1,volumen / fracción de llenado,contactohoy_capacidad,2026-12-01
+Sistema Cutzamala,15,Valle de Bravo,99.1,2026-12-14,jornada,394.2,volumen / fracción de llenado,jornada,2026-12-14
+Sistema Cutzamala,15,Villa Victoria,90.4,2026-12-14,jornada,185.7,volumen / fracción de llenado,jornada,2026-12-14
+Sistema Cutzamala,16,El Bosque,99.1,2026-12-14,jornada,202.4,volumen / fracción de llenado,jornada,2026-12-14
