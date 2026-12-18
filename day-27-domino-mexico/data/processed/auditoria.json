@@ -1,0 +1,33 @@
+{
+  "municipios": 2478,
+  "poblacion": 130393389,
+  "desplazamiento_mediano_km": 3.8346258512185,
+  "desplazamiento_max_km": 47.450646075661254,
+  "top5": [
+    {
+      "NOM_MUN": "Tijuana",
+      "NOM_ENT": "Baja California",
+      "POBTOT": 1999816
+    },
+    {
+      "NOM_MUN": "Iztapalapa",
+      "NOM_ENT": "Ciudad de México",
+      "POBTOT": 1877417
+    },
+    {
+      "NOM_MUN": "León",
+      "NOM_ENT": "Guanajuato",
+      "POBTOT": 1811061
+    },
+    {
+      "NOM_MUN": "Puebla",
+      "NOM_ENT": "Puebla",
+      "POBTOT": 1703303
+    },
+    {
+      "NOM_MUN": "Ecatepec de Morelos",
+      "NOM_ENT": "México",
+      "POBTOT": 1652119
+    }
+  ]
+}
